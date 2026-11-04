@@ -37,8 +37,8 @@ I'm a final-year **Information Technology** student building **backend APIs and 
 
 | Domain | Technologies |
 |:---|:---|
-| **Languages** | Python · Java |
-| **Backend** | FastAPI ·  REST APIs · Kafka |
+| **Languages** | Python · C++ |
+| **Backend** | FastAPI ·  REST APIs · RabbitMQ |
 | **Databases & Caching** | MySQL · MongoDB · Redis |
 | **AI & ML** | RAG · LLMs · LangChain · ChromaDB · Supervised Learning |
 | **LLM Providers** | Gemini · OpenRouter |
