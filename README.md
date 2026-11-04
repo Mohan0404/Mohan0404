@@ -46,7 +46,7 @@ I'm a final-year **Information Technology** student building **backend APIs and 
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,java,fastapi,mysql,mongodb,redis,kafka,docker,kubernetes,git,github,postman" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=python,java,fastapi,mysql,mongodb,redis,rabbitmq,docker,kubernetes,git,github,postman" alt="Technology icons" />
 
 </div>
 
