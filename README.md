@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=46&lines=Python+%7C+FastAPI+%7C+REST+APIs;RAG+Pipelines+%7C+LangChain+%7C+ChromaDB;LLM+Integration+%7C+Gemini+%7C+OpenRouter;Final-Year+IT+Student+%7C+Open+to+Internships+%26+Entry-Level+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=1200&color=7C3AED&center=true&vCenter=true&width=760&height=46&lines=Python+%7C+ExpressJS+%7C+REST+APIs;RAG+Pipelines+%7C+LangChain+%7C+ChromaDB;LLM+Integration+%7C+Gemini+%7C+OpenRouter;Final-Year+IT+Student+%7C+Open+to+Internships+%26+Entry-Level+Roles" alt="Typing SVG" />
 </div>
 
 <br/>
@@ -21,14 +21,21 @@
 
 ## ◈ About Me
 
-I'm a final-year **Information Technology** student building **backend APIs and AI-powered applications**. My work centers on **Retrieval-Augmented Generation (RAG)**, **LLM integration**, and the **Python backend services** that make AI features reliable to use.
+I'm a final-year **Information Technology** student at Thiagarajar College of Engineering, interested in building reliable backend systems and AI-powered applications.
 
-- I build **FastAPI** services backed by **MySQL, MongoDB, and Redis**.
-- I work with the full RAG flow: ingestion, chunking, embeddings, vector retrieval, and grounded answers.
-- I'm progressing toward building scalable, production-oriented AI systems, one project at a time.
+My primary focus is **backend engineering, API design, database systems, and AI integration**. I enjoy understanding how applications work behind the scenes, from designing data models and building REST APIs to integrating AI capabilities into backend services.
 
-> Open to **software engineering internships** and **entry-level AI / backend engineering** roles.
+Building backend applications using **Python, JavaScript, Node.js, and Express.js**.
 
+Learning and implementing **REST API architecture, authentication, middleware, and layered backend design**.
+
+Working with relational and NoSQL databases, particularly **MySQL, MongoDB, and Redis**.
+
+Exploring RAG pipelines, vector search, embeddings, and LLM integrations.
+
+Strengthening problem-solving skills through Data Structures and Algorithms in Python.
+
+I'm working toward becoming a well-rounded software engineer with strong foundations in backend development, database engineering, and applied AI.
 ---
 
 ## ◈ Tech Stack
@@ -37,16 +44,19 @@ I'm a final-year **Information Technology** student building **backend APIs and 
 
 | Domain | Technologies |
 |:---|:---|
-| **Languages** | Python · C++ |
-| **Backend** | FastAPI ·  REST APIs · RabbitMQ |
-| **Databases & Caching** | MySQL · MongoDB · Redis |
-| **AI & ML** | RAG · LLMs · LangChain · ChromaDB · Supervised Learning |
-| **LLM Providers** | Gemini · OpenRouter |
-| **Tools** | Git · GitHub · Postman · Docker · Kubernetes |
+| **Languages** | Python · JavaScript (ES6+) · SQL|
+| **Frontend** | HTML5 · React |
+| **Backend** | NodeJS ·  ExpressJS ·  REST APIs · RabbitMQ |
+| **API & Architecture** | HTTP · REST · Middleware · JWT Authentication · Layered Architecture |
+| **Databases** | MySQL · MongoDB |
+| **Caching & Data Retrieval** | Redis · ChromaDB · Vector Search |
+| **AI & ML** | RAG · LLM Integration · LangChain |
+| **LLM Providers** | Gemini · Groq · OpenRouter |
+| **Developer Tools** | Git · GitHub · Postman · Docker |
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,java,fastapi,mysql,mongodb,redis,rabbitmq,docker,kubernetes,git,github,postman" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=python,javascript,nodejs,expressjs,html,react,mysql,mongodb,redis,rabbitmq,docker,git,github,postman" alt="Technology icons" />
 
 </div>
 
@@ -102,8 +112,8 @@ An **AI-powered hackathon and competition discovery platform** that aggregates o
 |:---|:---|
 | **RAG Engineering** | Improving chunking, retrieval quality, and citation accuracy |
 | **LLM Integration** | Working with multiple providers (Gemini, OpenRouter) through LangChain |
-| **Backend** | Building cleaner, better-structured FastAPI services |
-| **Exploring** | Langchain multi-agent workflows · Kafka messaging fundamentals |
+| **Backend** | Building cleaner, better-structured backend services |
+| **Exploring** | Langchain agent workflows ·  messaging queue fundamentals |
 | **Problem Solving** | Data structures and algorithms in Python |
 
 </div>
