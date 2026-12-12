@@ -25,7 +25,7 @@ I'm a final-year **Information Technology** student at Thiagarajar College of En
 
 My primary focus is **backend engineering, API design, database systems, and AI integration**. I enjoy understanding how applications work behind the scenes, from designing data models and building REST APIs to integrating AI capabilities into backend services.
 
-Building backend applications using **Python, JavaScript, Node.js, and Express.js**.
+Building backend applications using **Python, FastAPI, JavaScript, Node.js, and Express.js**.
 
 Learning and implementing **REST API architecture, authentication, middleware, and layered backend design**.
 
@@ -35,7 +35,6 @@ Exploring RAG pipelines, vector search, embeddings, and LLM integrations.
 
 Strengthening problem-solving skills through Data Structures and Algorithms in Python.
 
-I'm working toward becoming a well-rounded software engineer with strong foundations in backend development, database engineering, and applied AI.
 ---
 
 ## ◈ Tech Stack
@@ -46,7 +45,7 @@ I'm working toward becoming a well-rounded software engineer with strong foundat
 |:---|:---|
 | **Languages** | Python · JavaScript (ES6+) · SQL|
 | **Frontend** | HTML5 · React |
-| **Backend** | NodeJS ·  ExpressJS ·  REST APIs · RabbitMQ |
+| **Backend** | NodeJS ·  ExpressJS ·  FastAPI · REST APIs · RabbitMQ |
 | **API & Architecture** | HTTP · REST · Middleware · JWT Authentication · Layered Architecture |
 | **Databases** | MySQL · MongoDB |
 | **Caching & Data Retrieval** | Redis · ChromaDB · Vector Search |
@@ -56,7 +55,7 @@ I'm working toward becoming a well-rounded software engineer with strong foundat
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,javascript,nodejs,expressjs,html,react,mysql,mongodb,redis,rabbitmq,docker,git,github,postman" alt="Technology icons" />
+<img src="https://skillicons.dev/icons?i=python,javascript,fastapi,nodejs,expressjs,html,react,mysql,mongodb,redis,rabbitmq,docker,git,github,postman" alt="Technology icons" />
 
 </div>
 
